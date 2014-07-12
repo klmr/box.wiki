@@ -11,6 +11,17 @@ Python’s support for relative imports started with [PEP 328][], and is only su
 Implementation
 ==============
 
+Attaching
+---------
+
+Providing the `attach = TRUE` argument causes the imported module to be attached *locally*. This is in contrast to normal calls to `base::attach`, which cause an environment to be accessible from everywhere.
+
+Local attachment is implemented by inserting the module environment into the calling environment’s `parent.env` chain. After `import(…, attach = TRUE)` is called, `parent.env(environment())` refers to the imported module.
+
+If `attach` is a list of names instead of a `TRUE` or `FALSE`, only those names are imported *and* attached. If the list contains names not available in the module, an error is raised.
+
+If `attach = FALSE`, the module will not be attached. However, when the module contains operators, the default behaviour is to export the *operators* since they are otherwise not meaningfully usable in the calling code. This behaviour can be controlled with the `attach_operators` argument.
+
 File encoding
 -------------
 
