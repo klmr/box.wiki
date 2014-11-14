@@ -1,5 +1,3 @@
-# Design rationale
-
 ## Why? Why not use / write packages?
 
 While using R for exploratory data analysis as well as writing more robust

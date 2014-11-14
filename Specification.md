@@ -1,5 +1,4 @@
-Introduction
-============
+## Introduction
 
 R modules are adapted from [Python][] (without being a 1:1 copy) and also take some inspiration from the [node.js module system][node.js].
 
@@ -8,11 +7,9 @@ Unlike in C# or Java, R modules don’t have a project root or root namespace; i
 Python’s support for relative imports started with [PEP 328][], and is only supported for the `from … import …` syntax. By contrast, node.js imports are always relative, same as R imports. For these reasons, this part of the specification more closely mirrors node.js than Python – including, but only incidentally, the import syntax.
 
 
-Implementation
-==============
+## Implementation
 
-Attaching
----------
+### Attaching
 
 Providing the `attach = TRUE` argument causes the imported module to be attached *locally*. This is in contrast to normal calls to `base::attach`, which cause an environment to be accessible from everywhere.
 
@@ -22,8 +19,7 @@ If `attach` is a list of names instead of a `TRUE` or `FALSE`, only those names 
 
 If `attach = FALSE`, the module will not be attached. However, when the module contains operators, the default behaviour is to export the *operators* since they are otherwise not meaningfully usable in the calling code. This behaviour can be controlled with the `attach_operators` argument.
 
-File encoding
--------------
+### File encoding
 
 The only supported file encoding is UTF-8 without BOM. In the future, modules could support explicit encoding declarations similar to Python’s modules. This is notably different from default R source files (and packages), which have no standard encoding, and no way of specifying one, either, and are thus limited to a conservative character set not exceeding one byte.
 

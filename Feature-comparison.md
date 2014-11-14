@@ -1,5 +1,3 @@
-# Feature comparison
-
 ## With source files (`source`)
 
 Because of this package’s design, modules can directly replace `source`

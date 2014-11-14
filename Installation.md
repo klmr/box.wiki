@@ -1,5 +1,3 @@
-# Installation
-
 ## With *devtools* installed
 
 *modules* is not hosted on CRAN at the moment<sup>1</sup>. If you have
