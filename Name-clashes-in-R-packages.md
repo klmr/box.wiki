@@ -1,6 +1,10 @@
-Namespaces aim to eliminate name clashes when using R packages. Starting with R 3.0, [namespaces are *mandatory* for packages](http://cran.r-project.org/doc/manuals/R-exts.html#Package-namespaces).
+Namespaces aim to eliminate name clashes when using R packages. Starting with R
+3.0, [namespaces are *mandatory* for
+packages](http://cran.r-project.org/doc/manuals/R-exts.html#Package-namespaces).
 
-Yet name clashes can still happen. I’m uncertain how or why, but here’s a reproducible name clash under R 3.0.2 using R packages ([<kbd>Gist</kbd>](https://gist.github.com/klmr/10019620)):
+Yet name clashes can still happen. I’m uncertain how or why, but here’s a
+reproducible name clash under R 3.0.2 using R packages
+([<kbd>Gist</kbd>](https://gist.github.com/klmr/10019620)):
 
 ```splus
 # R 3.0.2
