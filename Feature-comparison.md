@@ -1,4 +1,10 @@
-## With source files (`source`)
+Comparison with …
+
+* [Source files (`source`)](#source-files-source)
+* [Packages (`library`)](#packages-library)
+* [Python’s `import` mechanism](#pythons-import-mechanism)
+
+## Source files (`source`)
 
 Because of this package’s design, modules can directly replace `source`
 statements in code; in most cases,
@@ -49,7 +55,7 @@ import('relative/path/file', attach = TRUE)
   interactive help on module contents is subsequently available via the usual
   mechanisms (e.g. `?mod$fun`).
 
-## With packages (`library`)
+## Packages (`library`)
 
 Modules are conceived as a lightweight alternative to packages (see
 [rationale](Design-rationale)). As such, modules are generally intended to be
@@ -77,7 +83,7 @@ more lightweight than packages.
 
 [Rcpp]: http://www.rcpp.org/
 
-## With Python’s `import` mechanism
+## Python’s `import` mechanism
 
 R modules are heavily inspired by Python modules, but embedded in R syntax.
 
