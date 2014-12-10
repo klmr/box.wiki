@@ -1,4 +1,10 @@
-## Why? Why not use / write packages?
+This document aims to answer the following questions regarding the design of the *modules* package. For questions regarding the *implementation*, refer to the wiki page on [Specification](https://github.com/klmr/modules/wiki/Specification).
+
+* [**Why?** Why not use/write packages?](#why-why-not-usewrite-packages)
+* [Why do I manually need to assign the loaded module to a variable?](#why-do-i-manually-need-to-assign-the-loaded-module-to-a-variable)
+* [Why are nested names accessed via `$`?](#why-are-nested-names-accessed-via-)
+
+## **Why?** Why not use/write packages?
 
 While using R for exploratory data analysis as well as writing more robust
 analysis code, I have experienced the R mechanism of clumsily `source`ing lots
