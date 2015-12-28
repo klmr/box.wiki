@@ -48,6 +48,8 @@ import('relative/path/file', attach = TRUE)
 * Doc comments inside a module source file are parsed during `import`, and
   interactive help on module contents is subsequently available via the usual
   mechanisms (e.g. `?mod$fun`).
+* All module source files are assumed to be encoded as UTF-8, which is nowadays
+  the only sane default.
 
 ## With packages (`library`)
 
