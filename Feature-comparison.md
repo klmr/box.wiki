@@ -16,9 +16,11 @@ import('relative/path/file', attach = TRUE)
 
 * Module content is loaded into its own private environment, akin to setting the
   `local=TRUE` option. It thus avoids polluting the global environment.
+
 * Since modules are environments, a module’s content can be listed easily via
   `ls(modulename)`, and R shells provide auto-completion when writing
   `modulename$` and pressing <kbd>Tab</kbd> repeatedly.
+
 * Modules can be executed directly (via `Rscript module.r` or similar) or
   `import`ed. Unlike via `source`, a module *knows* when it’s being `import`ed,
   which allows code to be executed conditionally only when it is executed
@@ -34,20 +36,25 @@ import('relative/path/file', attach = TRUE)
   mechanism. `module_name` returns a module’s name. Module source files which
   are being executed directly don’t act as modules and hence have no name
   (`module_name()` is `NULL`).
+
 * Modules can import other modules relative to their own path, without having to
   `chdir` to the module’s path (similar to the `source` option `chdir=TRUE`, but
   preserving `getwd()`).
+
 * `import` uses a standardised, customisable search path to locate modules,
   making it easy to reuse source files across projects without having to copy
   them around.
+
 * Repeatedly `import`ing, even in different modules, loads the module only once.
   This makes it particularly well-suited for structuring projects into small,
   decomposable units. This project was mainly borne out of the frustration that
   is repeatedly `source`ing the same file, or alternatively having one “master
   header” file which includes all other source files.
+
 * Doc comments inside a module source file are parsed during `import`, and
   interactive help on module contents is subsequently available via the usual
   mechanisms (e.g. `?mod$fun`).
+
 * All module source files are assumed to be encoded as UTF-8, which is nowadays
   the only sane default.
 
@@ -58,20 +65,26 @@ Modules are conceived as a lightweight alternative to packages (see
 more lightweight than packages.
 
 * Most importantly, modules often consist of single source code files.
+
 * Modules do not need a `DESCRIPTION` file or similar.
+
 * Modules offer more stringent protection against name clashes. While attaching
   to the R `search()` path is supported, it’s not the default, and (like in
   Python), it’s generally discouraged in favour of explicitly qualifying
   accesses to the module with the module name (or an alias).
+
 * Changing a module does not necessitate a module reinstall, the changes are
   available directly to clients (and even to running sessions, via `reload`).
+
 * Modules can be local to a project. This allows structuring projects
   internally, something that packages only allow at coarse level. In particular,
   modules can be *nested* as in Python to create hierarchies, and this is in
   fact encouraged.
+
 * As of now, there is no support for non-R code or dynamic libraries (but one
   may of course use facilities such as `dyn.load` and [Rcpp][] to include
   compiled code).
+
 * Control over exported and imported symbols is less fine-grained than for
   packages with namespace for now. This is intentional, since modules handle
   namespaces (via environments) more stringently than packages by default.
