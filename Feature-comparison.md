@@ -37,9 +37,9 @@ import('relative/path/file', attach = TRUE)
 * Modules can import other modules relative to their own path, without having to
   `chdir` to the module’s path (similar to the `source` option `chdir=TRUE`, but
   preserving `getwd()`).
-* `import` uses a standardised, customisable search path to locate modules (but
-  giving precedence to modules in the current directory), making it easy to
-  reuse source files across projects without having to copy them around.
+* `import` uses a standardised, customisable search path to locate modules,
+  making it easy to reuse source files across projects without having to copy
+  them around.
 * Repeatedly `import`ing, even in different modules, loads the module only once.
   This makes it particularly well-suited for structuring projects into small,
   decomposable units. This project was mainly borne out of the frustration that
