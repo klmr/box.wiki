@@ -10,7 +10,4 @@
 ## Vignettes
 
 * [Basic usage](../blob/master/inst/doc/basic_usage.md)
-
-## Demos
-
-* [Using Rcpp](../blob/master/inst/demo/examples.md) (foreign language interface)
+* [Using Rcpp](../blob/master/inst/doc/foreign-function-interface.md)
