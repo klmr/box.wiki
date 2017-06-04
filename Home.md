@@ -5,6 +5,7 @@
 * [Design rationale](Design-rationale)
 * [Specification](Specification)
 * [Name clashes in R packages](Name-clashes-in-R-packages)
+* [Contributing](../blob/develop/CONTRIBUTING.md)
 
 ## Vignettes
 
