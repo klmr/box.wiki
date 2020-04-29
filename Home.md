@@ -9,5 +9,5 @@
 
 ## Vignettes
 
-* [Basic usage](../blob/master/inst/doc/basic_usage.md)
-* [Using Rcpp](../blob/master/inst/doc/foreign-function-interface.md)
+* [Basic usage](../blob/master/doc/basic_usage.md)
+* [Using Rcpp](../blob/master/doc/foreign-function-interface.md)
